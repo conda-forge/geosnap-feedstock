@@ -21,7 +21,6 @@ requirements:
     - setuptools >=61.0
     - setuptools-scm >=6.2
   run:
-    - ibis-framework
     - numpy
     - pyproj >=3
     - python >={{ python_min }}
@@ -49,6 +48,7 @@ requirements:
     - ibis-framework >=0.12
     - ultraplot
     - lonboard
+    - duckdb <1.5
 
 test:
   requires:
